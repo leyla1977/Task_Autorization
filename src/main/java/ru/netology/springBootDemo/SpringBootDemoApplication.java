@@ -9,10 +9,8 @@ public class SpringBootDemoApplication {
 
 	public static void main(String[] args) {
 
+		SpringApplication.run(SpringBootDemoApplication.class, args);
 
-		ApplicationContext context = SpringApplication.run(SpringBootDemoApplication.class, args);
-		SystemProfile profile = context.getBean(SystemProfile.class);
-		System.out.println(profile.getProfile());
 	}
 
 }

@@ -1,0 +1,9 @@
+version: "3.8"
+
+services:
+  my-spring-app:
+    build: ./
+    container_name: my-spring-app
+    ports:
+      - "8080:8080"
+
